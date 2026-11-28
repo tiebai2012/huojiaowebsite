@@ -399,20 +399,11 @@ svg {
   border-radius: var(--radius-sm);
   background: #fff;
   text-align: center;
-}
-
-.value strong {
-  display: block;
-  font-size: 20px;
   color: var(--accent-strong);
+  font-size: 20px;
+  font-weight: 700;
   letter-spacing: 0.08em;
-}
-
-.value span {
-  display: block;
-  margin-top: 6px;
-  color: var(--text-faint);
-  font-size: 13px;
+  line-height: 1.5;
 }
 
 /* ---------- 项目卡 ---------- */
@@ -571,6 +562,10 @@ svg {
   .values {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
+
+  .value {
+    font-size: 18px;
+  }
 }
 
 @media (max-width: 640px) {
@@ -617,6 +612,11 @@ svg {
 
   .values {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .value {
+    font-size: 16px;
+    letter-spacing: 0.04em;
   }
 
   .card {
